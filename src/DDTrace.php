@@ -28,6 +28,11 @@ if (!extension_loaded('ddtrace')) {
     {
     }
 
+    function logs_correlation_trace_id(): string
+    {
+        return '';
+    }
+
     /**
      * @param \Closure|array|null $tracingClosureOrConfigArray
      */
